@@ -1,2 +1,2 @@
 # Nier-Automata-Weapon-Conversion-Tool
-old account
+**Moved to [here](https://github.com/cnbldn/Nier-Automata-Weapon-Conversion-Tool).**
